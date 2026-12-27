@@ -1,0 +1,55 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/characters/player/female/anime-girl-in-casual-clothes_rigged.glb" id="1"]
+[ext_resource type="PackedScene" path="res://assets/characters/player/male/anime-man-character_rigged.glb" id="2"]
+[ext_resource type="PackedScene" path="res://assets/characters/npcs/female/anime-woman-character_rigged.glb" id="3"]
+[ext_resource type="PackedScene" path="res://assets/characters/npcs/male/anime-style-boy-character_rigged.glb" id="4"]
+
+[sub_resource type="Environment" id="1"]
+background_mode = 1
+background_color = Color(0.55, 0.78, 0.92, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.96, 0.95, 0.94, 1)
+ambient_light_energy = 0.85
+
+[sub_resource type="BoxMesh" id="2"]
+size = Vector3(12, 0.4, 5)
+
+[node name="CharacterPreview" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("1")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.866025, -0.353553, 0.353553, 0, 0.707107, 0.707107, -0.5, -0.612372, 0.612372, 0, 6, 4)
+shadow_enabled = true
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.984808, 0.173648, 0, -0.173648, 0.984808, 0, 1.35, 4.2)
+current = true
+
+[node name="Stage" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2, 0)
+mesh = SubResource("2")
+
+[node name="MainFemale" parent="." instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1, 0, 0)
+
+[node name="MainMale" parent="." instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, 0, 0)
+
+[node name="FemaleNPC" parent="." instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 0, 0)
+
+[node name="MaleNPC" parent="." instance=ExtResource("4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1, 0, 0)
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="Title" type="Label" parent="HUD"]
+offset_left = 24.0
+offset_top = 20.0
+offset_right = 1256.0
+offset_bottom = 52.0
+text = "Phase 1 Character Preview: Main Female | Main Male | Female NPC | Male NPC (23-Bone Rigged Derivatives; Originals Static)"
+horizontal_alignment = 1
