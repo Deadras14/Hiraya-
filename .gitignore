@@ -1,0 +1,9 @@
+# Godot 4.x generated cache
+.godot/
+
+# Original large asset archives (>100MB GitHub limit; preserved locally in assets/)
+assets/*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
