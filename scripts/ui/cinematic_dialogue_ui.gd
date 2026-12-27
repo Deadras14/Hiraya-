@@ -49,7 +49,7 @@ func _build_ui() -> void:
 	_name_plate.texture = load("res://assets_extracted/ui/dialogue_gui/namebox_2_yellow.png")
 	_name_plate.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	_name_plate.stretch_mode = TextureRect.STRETCH_SCALE
-	_name_plate.position = Vector2(36, -34)
+	_name_plate.position = Vector2(36, -46)
 	_name_plate.size = Vector2(280, 56)
 	_panel.add_child(_name_plate)
 
@@ -65,7 +65,7 @@ func _build_ui() -> void:
 	_body_lbl.set_anchors_preset(Control.PRESET_FULL_RECT)
 	_body_lbl.offset_left = 48
 	_body_lbl.offset_right = -70
-	_body_lbl.offset_top = 40
+	_body_lbl.offset_top = 48
 	_body_lbl.offset_bottom = -30
 	_body_lbl.bbcode_enabled = true
 	_body_lbl.mouse_filter = Control.MOUSE_FILTER_IGNORE

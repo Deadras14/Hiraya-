@@ -63,6 +63,8 @@ func _ready() -> void:
 	_update_schedule_target()
 
 func _physics_process(delta: float) -> void:
+	if _label:
+		_label.visible = (GameManager.current_state == GameManager.GameState.PLAYING)
 	if GameManager.current_state != GameManager.GameState.PLAYING:
 		if _animator:
 			var is_talking := DialogueManager.is_active and DialogueManager.current_npc_node == self

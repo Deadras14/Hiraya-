@@ -33,24 +33,59 @@ MonetizationManager="*res://scripts/autoload/monetization_manager.gd"
 
 window/size/viewport_width=1280
 window/size/viewport_height=720
-window/size/mode=0
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
-window/handheld/orientation=0
 
 [input_devices]
 
 pointing/emulate_touch_from_mouse=true
 
-[internationalization]
-
-locale/translations=PackedStringArray()
-
 [rendering]
 
 renderer/rendering_method="mobile"
-renderer/rendering_method.mobile="mobile"
 textures/vram_compression/import_etc2_astc=true
-environment/defaults/default_clear_color=Color(0.55, 0.78, 0.92, 1)
-lights_and_shadows/directional_shadow/soft_shadow_filter_quality=2
 anti_aliasing/quality/msaa_3d=1
+environment/defaults/default_clear_color=Color(0.55, 0.78, 0.92, 1)
+
+[shader_globals]
+
+toon_wind_direction={
+"type": "vec2",
+"value": Vector2(0.9397, 0.342)
+}
+toon_wind_strength={
+"type": "float",
+"value": 1.0
+}
+toon_wind_gust={
+"type": "float",
+"value": 1.0
+}
+toon_wind_drift={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+toon_wind_seed={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+toon_wind_phase={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+toon_wind_flow={
+"type": "sampler3D",
+"value": "res://addons/toon_wind/toon_wind_flow.tres"
+}
+toon_rain_amount={
+"type": "float",
+"value": 0.0
+}
+toon_rain_wet={
+"type": "float",
+"value": 0.0
+}
+toon_rain_pool={
+"type": "float",
+"value": 0.0
+}

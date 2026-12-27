@@ -1,4 +1,4 @@
-class_name VirtualJoystick
+class_name HirayaJoystick
 extends Control
 ## Touch-friendly mobile virtual joystick with mouse emulation support.
 

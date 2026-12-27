@@ -11,8 +11,8 @@ var _quest_lbl: Label
 var _interact_btn: Button
 var _toast_panel: PanelContainer
 var _toast_lbl: Label
-const VirtualJoystickScript := preload("res://scripts/ui/virtual_joystick.gd")
-var _joystick: Control
+const HirayaJoystickScript := preload("res://scripts/ui/virtual_joystick.gd")
+var _joystick: HirayaJoystickScript
 var _player: Node = null
 
 func _ready() -> void:
@@ -95,7 +95,7 @@ func _build_hud() -> void:
 		bar.add_child(btn)
 
 	# Bottom-left Virtual Joystick
-	_joystick = VirtualJoystickScript.new()
+	_joystick = HirayaJoystickScript.new()
 	_joystick.set_anchors_preset(Control.PRESET_BOTTOM_LEFT)
 	_joystick.offset_left = 28
 	_joystick.offset_bottom = -28

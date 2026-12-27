@@ -16,11 +16,18 @@ func _ready() -> void:
 	GameManager.set_state(GameManager.GameState.PLAYING)
 	SaveManager.register_provider("farm", self)
 
+	var wind := ToonWind.new()
+	add_child(wind)
+
 	_build_environment_and_paths()
 	_build_trees()
 	_build_buildings()
 	_build_farm_and_gathering()
 	_spawn_npcs()
+
+	# Face South (+Z) toward the Village Plaza & shops on spawn
+	player._cam_yaw = PI
+	player.model_mount.rotation.y = PI
 
 	_hud = GameHUD.new()
 	add_child(_hud)
@@ -100,21 +107,22 @@ func _build_environment_and_paths() -> void:
 			f.position = pos
 			add_child(f)
 
-	# Main street stone paths
+	# Main street stone paths (2.14 * 2.0 = 4.28 units per segment, rotated 90 deg along Z)
 	var path_res := load("res://assets_extracted/buildings/paths_and_floors/path_arch_street_straight.glb") as PackedScene
 	if path_res:
-		for z in [-12.0, -7.3, -2.6, 11.4]:
+		for i in range(7):
 			var p := path_res.instantiate()
-			p.scale = Vector3(2.2, 1.0, 2.2)
-			p.position = Vector3(0, 0.03, z)
+			p.scale = Vector3(2.0, 1.0, 2.0)
+			p.rotation.y = PI * 0.5
+			p.position = Vector3(0, 0.02, -15.5 + i * 4.28)
 			add_child(p)
 
-	# San Isidro River (scenic water strip along z = -19)
+	# San Isidro River (scenic water strip along z = -20)
 	var river := MeshInstance3D.new()
 	var plane := PlaneMesh.new()
 	plane.size = Vector2(120, 7.5)
 	river.mesh = plane
-	river.position = Vector3(0, 0.04, -20.0)
+	river.position = Vector3(0, 0.08, -20.0)
 	var wmat := StandardMaterial3D.new()
 	wmat.albedo_color = Color(0.24, 0.62, 0.80, 0.86)
 	wmat.roughness = 0.15

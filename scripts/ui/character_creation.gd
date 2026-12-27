@@ -71,8 +71,8 @@ func _build_ui() -> void:
 	svp.add_child(sun)
 
 	var cam := Camera3D.new()
-	cam.position = Vector3(0, 1.15, 2.6)
-	cam.look_at(Vector3(0, 0.95, 0), Vector3.UP)
+	cam.position = Vector3(0, 1.02, 2.05)
+	cam.look_at(Vector3(0, 0.92, 0), Vector3.UP)
 	svp.add_child(cam)
 
 	_preview_mount = Node3D.new()
@@ -98,7 +98,11 @@ func _build_ui() -> void:
 	_name_edit = LineEdit.new()
 	_name_edit.text = GameManager.player_name
 	_name_edit.placeholder_text = "Enter your name..."
-	_name_edit.custom_minimum_size = Vector2(0, 44)
+	_name_edit.custom_minimum_size = Vector2(0, 46)
+	_name_edit.add_theme_stylebox_override("normal", HirayaUITheme.create_button_style(HirayaUITheme.COL_PARCHMENT_DARK, 10))
+	_name_edit.add_theme_stylebox_override("focus", HirayaUITheme.create_button_style(Color.WHITE, 10))
+	_name_edit.add_theme_color_override("font_color", HirayaUITheme.COL_INK)
+	_name_edit.add_theme_font_size_override("font_size", 18)
 	v.add_child(_name_edit)
 
 	var style_btn := Button.new()
