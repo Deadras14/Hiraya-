@@ -1,0 +1,46 @@
+[gd_scene load_steps=6 format=3]
+
+[sub_resource type="StandardMaterial3D" id="1"]
+albedo_color = Color(0.32, 0.68, 0.34, 1)
+roughness = 0.9
+
+[sub_resource type="SphereMesh" id="2"]
+material = SubResource("1")
+radius = 0.55
+height = 0.65
+radial_segments = 8
+rings = 4
+
+[sub_resource type="StandardMaterial3D" id="3"]
+albedo_color = Color(0.98, 0.64, 0.72, 1)
+roughness = 0.7
+
+[sub_resource type="SphereMesh" id="4"]
+material = SubResource("3")
+radius = 0.14
+height = 0.22
+radial_segments = 6
+rings = 4
+
+[sub_resource type="StandardMaterial3D" id="5"]
+albedo_color = Color(0.98, 0.86, 0.36, 1)
+roughness = 0.7
+
+[node name="FlowerCluster" type="Node3D"]
+
+[node name="Bush" type="MeshInstance3D" parent="."]
+transform = Transform3D(1.1, 0, 0, 0, 0.7, 0, 0, 0, 1.1, 0, 0.22, 0)
+mesh = SubResource("2")
+
+[node name="Flower1" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.22, 0.44, 0.16)
+mesh = SubResource("4")
+
+[node name="Flower2" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24, 0.42, -0.14)
+mesh = SubResource("4")
+surface_material_override/0 = SubResource("5")
+
+[node name="Flower3" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05, 0.48, 0.22)
+mesh = SubResource("4")

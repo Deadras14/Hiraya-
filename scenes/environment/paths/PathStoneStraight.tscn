@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/buildings/hortus_lyrae/paths_and_floors/path_stone_street_straight.glb" id="1"]
+
+[node name="PathStoneStraight" type="Node3D"]
+
+[node name="Model" parent="." instance=ExtResource("1")]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 0, -0.18, 0)

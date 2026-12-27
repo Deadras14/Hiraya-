@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/buildings/hortus_lyrae/village/farm_lv1__seedling_bed.glb" id="1"]
+
+[sub_resource type="BoxShape3D" id="1"]
+size = Vector3(5, 3, 5)
+
+[node name="FarmLv1" type="Node3D"]
+
+[node name="Model" parent="." instance=ExtResource("1")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+shape = SubResource("1")

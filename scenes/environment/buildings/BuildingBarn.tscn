@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/buildings/hortus_lyrae/village/barn_lv1__thatched_barn.glb" id="1"]
+
+[sub_resource type="BoxShape3D" id="1"]
+size = Vector3(8.0, 5.7, 8.4)
+
+[node name="BuildingBarn" type="StaticBody3D"]
+
+[node name="Model" parent="." instance=ExtResource("1")]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.85, 0)
+shape = SubResource("1")

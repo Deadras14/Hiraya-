@@ -1,0 +1,46 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/assets/buildings/building_curio_lv1.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/assets/buildings/building_barn_lv1.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/assets/buildings/building_farm_lv1.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/assets/buildings/bridge_stone_street_2.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://assets/buildings/hortus_lyrae/paths_and_floors/path_arch_street_straight.glb" id="5"]
+[ext_resource type="PackedScene" path="res://assets/buildings/hortus_lyrae/village/amberworks_lv1__sunlit_hearth.glb" id="6"]
+
+[sub_resource type="Environment" id="1"]
+background_mode = 1
+background_color = Color(0.55, 0.78, 0.92, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.95, 0.93, 0.88, 1)
+ambient_light_energy = 0.75
+
+[node name="BuildingAssetTest" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("1")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.866025, -0.353553, 0.353553, 0, 0.707107, 0.707107, -0.5, -0.612372, 0.612372, 0, 12, 0)
+shadow_enabled = true
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(0.866025, -0.211309, 0.453154, 0, 0.906308, 0.422618, -0.5, -0.365998, 0.784886, 14, 11, 20)
+current = true
+
+[node name="CurioLv1" parent="." instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, -4)
+
+[node name="BarnLv1" parent="." instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -6)
+
+[node name="FarmLv1" parent="." instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, -4)
+
+[node name="AmberworksLv1" parent="." instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 6)
+
+[node name="BridgeStoneStreet2" parent="." instance=ExtResource("4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 6)
+
+[node name="PathStraight" parent="." instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2)

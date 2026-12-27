@@ -1,0 +1,39 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/npc/npc_base.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/characters/npcs/male/anime-style-boy-character_rigged.glb" id="2"]
+[ext_resource type="Script" path="res://scripts/characters/character_customizer.gd" id="3"]
+[ext_resource type="Script" path="res://scripts/core/interactable.gd" id="4"]
+
+[sub_resource type="CapsuleShape3D" id="1"]
+radius = 0.35
+height = 1.7
+
+[sub_resource type="SphereShape3D" id="2"]
+radius = 1.6
+
+[node name="MaleNPC" type="CharacterBody3D"]
+script = ExtResource("1")
+npc_id = "npc_male_resident"
+display_name = "Kuya Marco"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.85, 0)
+shape = SubResource("1")
+
+[node name="VisualRoot" type="Node3D" parent="."]
+
+[node name="Model" parent="VisualRoot" instance=ExtResource("2")]
+
+[node name="CharacterCustomizer" type="Node" parent="." node_paths=PackedStringArray("visual_root")]
+script = ExtResource("3")
+visual_root = NodePath("../VisualRoot")
+
+[node name="Interactable" type="Area3D" parent="."]
+script = ExtResource("4")
+display_name = "Kuya Marco"
+prompt_text = "Talk to Kuya Marco"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactable"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("2")

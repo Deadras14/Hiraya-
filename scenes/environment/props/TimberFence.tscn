@@ -1,0 +1,38 @@
+[gd_scene load_steps=5 format=3]
+
+[sub_resource type="StandardMaterial3D" id="1"]
+albedo_color = Color(0.54, 0.36, 0.20, 1)
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="2"]
+material = SubResource("1")
+size = Vector3(0.14, 0.9, 0.14)
+
+[sub_resource type="BoxMesh" id="3"]
+material = SubResource("1")
+size = Vector3(2.6, 0.12, 0.08)
+
+[sub_resource type="BoxShape3D" id="4"]
+size = Vector3(2.7, 0.95, 0.25)
+
+[node name="TimberFence" type="StaticBody3D"]
+
+[node name="PostL" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.25, 0.45, 0)
+mesh = SubResource("2")
+
+[node name="PostR" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.25, 0.45, 0)
+mesh = SubResource("2")
+
+[node name="RailTop" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.72, 0)
+mesh = SubResource("3")
+
+[node name="RailMid" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.40, 0)
+mesh = SubResource("3")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.475, 0)
+shape = SubResource("4")

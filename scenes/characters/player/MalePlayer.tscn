@@ -1,0 +1,49 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/characters/player/player_controller.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/characters/player/male/anime-man-character_rigged.glb" id="2"]
+[ext_resource type="Script" path="res://scripts/characters/player/player_camera.gd" id="3"]
+[ext_resource type="Script" path="res://scripts/characters/player/player_interaction.gd" id="4"]
+[ext_resource type="Script" path="res://scripts/characters/character_customizer.gd" id="5"]
+
+[sub_resource type="CapsuleShape3D" id="1"]
+radius = 0.35
+height = 1.7
+
+[sub_resource type="SphereShape3D" id="2"]
+radius = 2.4
+
+[node name="MalePlayer" type="CharacterBody3D"]
+script = ExtResource("1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.85, 0)
+shape = SubResource("1")
+
+[node name="VisualRoot" type="Node3D" parent="."]
+
+[node name="Model" parent="VisualRoot" instance=ExtResource("2")]
+
+[node name="CharacterCustomizer" type="Node" parent="." node_paths=PackedStringArray("visual_root")]
+script = ExtResource("5")
+visual_root = NodePath("../VisualRoot")
+
+[node name="CameraRig" type="Node3D" parent="."]
+script = ExtResource("3")
+target_path = NodePath("..")
+
+[node name="SpringArm3D" type="SpringArm3D" parent="CameraRig"]
+spring_length = 4.8
+margin = 0.25
+
+[node name="Camera3D" type="Camera3D" parent="CameraRig/SpringArm3D"]
+current = true
+far = 250.0
+
+[node name="InteractionSensor" type="Area3D" parent="."]
+script = ExtResource("4")
+actor_path = NodePath("..")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractionSensor"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("2")

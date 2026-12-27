@@ -1,0 +1,37 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/buildings/hortus_lyrae/bridges/bridge_stone_street_2.glb" id="1"]
+
+[sub_resource type="BoxShape3D" id="1"]
+size = Vector3(13.6, 0.3, 2.6)
+
+[sub_resource type="BoxShape3D" id="2"]
+size = Vector3(2.4, 0.2, 2.6)
+
+[sub_resource type="BoxShape3D" id="3"]
+size = Vector3(17.2, 1.2, 0.25)
+
+[node name="BridgeStoneStreet2" type="StaticBody3D"]
+
+[node name="Model" parent="." instance=ExtResource("1")]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 0, -0.35, 0)
+
+[node name="DeckCollision" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 0)
+shape = SubResource("1")
+
+[node name="RampWest" type="CollisionShape3D" parent="."]
+transform = Transform3D(0.984808, -0.173648, 0, 0.173648, 0.984808, 0, 0, 0, 1, -7.8, -0.05, 0)
+shape = SubResource("2")
+
+[node name="RampEast" type="CollisionShape3D" parent="."]
+transform = Transform3D(0.984808, 0.173648, 0, -0.173648, 0.984808, 0, 0, 0, 1, 7.8, -0.05, 0)
+shape = SubResource("2")
+
+[node name="RailNorth" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.85, -1.25)
+shape = SubResource("3")
+
+[node name="RailSouth" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.85, 1.25)
+shape = SubResource("3")

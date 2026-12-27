@@ -1,0 +1,93 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/ui/dialogue/dialoguebox_light_blue.png" id="1"]
+[ext_resource type="Texture2D" path="res://assets/ui/dialogue/namebox_blue.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/ui/dialogue/statusbox_light_blue.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/ui/dialogue/choice_light_idle.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/ui/dialogue/btn_light_continue_idle.png" id="5"]
+
+[node name="DialogueGuiTest" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Backdrop" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.18, 0.24, 0.30, 1)
+
+[node name="Title" type="Label" parent="."]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 24.0
+offset_right = 900.0
+offset_bottom = 54.0
+text = "VisualNovelDialogueGUI PNG Asset Preview (License: UNKNOWN - Owner Verification Needed)"
+
+[node name="StatusBox" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 72.0
+offset_right = 332.0
+offset_bottom = 160.0
+texture = ExtResource("3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ChoiceBox" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 390.0
+offset_top = 240.0
+offset_right = 890.0
+offset_bottom = 320.0
+texture = ExtResource("4")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ChoiceLabel" type="Label" parent="ChoiceBox"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Sample Choice Button (choice_light_idle.png)"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="NameBox" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 420.0
+offset_right = 360.0
+offset_bottom = 472.0
+texture = ExtResource("2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="DialogueBox" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 100.0
+offset_top = 468.0
+offset_right = 1180.0
+offset_bottom = 668.0
+texture = ExtResource("1")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ContinueBtn" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 1010.0
+offset_top = 606.0
+offset_right = 1150.0
+offset_bottom = 650.0
+texture = ExtResource("5")
+expand_mode = 1
+stretch_mode = 5

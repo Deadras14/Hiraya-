@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://w3vw0uka6nyt"
+
+[deps]
+
+files=["res://assets/buildings/hortus_lyrae/INVENTORY.name.translation", "res://assets/buildings/hortus_lyrae/INVENTORY.triangles.translation", "res://assets/buildings/hortus_lyrae/INVENTORY.vertices.translation", "res://assets/buildings/hortus_lyrae/INVENTORY.materials.translation", "res://assets/buildings/hortus_lyrae/INVENTORY.textures.translation", "res://assets/buildings/hortus_lyrae/INVENTORY.largest.translation", "res://assets/buildings/hortus_lyrae/INVENTORY.animations.translation", "res://assets/buildings/hortus_lyrae/INVENTORY.rigged.translation", "res://assets/buildings/hortus_lyrae/INVENTORY.size.translation", "res://assets/buildings/hortus_lyrae/INVENTORY.made.translation"]
+
+source_file="res://assets/buildings/hortus_lyrae/INVENTORY.csv"
+dest_files=["res://assets/buildings/hortus_lyrae/INVENTORY.name.translation", "res://assets/buildings/hortus_lyrae/INVENTORY.triangles.translation", "res://assets/buildings/hortus_lyrae/INVENTORY.vertices.translation", "res://assets/buildings/hortus_lyrae/INVENTORY.materials.translation", "res://assets/buildings/hortus_lyrae/INVENTORY.textures.translation", "res://assets/buildings/hortus_lyrae/INVENTORY.largest.translation", "res://assets/buildings/hortus_lyrae/INVENTORY.animations.translation", "res://assets/buildings/hortus_lyrae/INVENTORY.rigged.translation", "res://assets/buildings/hortus_lyrae/INVENTORY.size.translation", "res://assets/buildings/hortus_lyrae/INVENTORY.made.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

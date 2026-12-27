@@ -1,0 +1,57 @@
+[gd_scene load_steps=11 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/environment/paths/FloorBrickwork4x4.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/environment/paths/PathStoneStraight.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/environment/buildings/BuildingAmberworksBakery.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/environment/buildings/BuildingKitchenRestaurant.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/environment/buildings/BuildingCurioGeneralStore.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/environment/buildings/BuildingDepotGrocery.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://scenes/environment/buildings/BuildingFlowerShop.tscn" id="7"]
+[ext_resource type="PackedScene" path="res://scenes/environment/props/VillageBench.tscn" id="8"]
+[ext_resource type="PackedScene" path="res://scenes/environment/props/StreetLamp.tscn" id="9"]
+[ext_resource type="PackedScene" path="res://scenes/environment/vegetation/FlowerCluster.tscn" id="10"]
+[ext_resource type="PackedScene" path="res://scenes/environment/vegetation/StylizedTree.tscn" id="11"]
+
+[node name="CommercialDistrict" type="Node3D"]
+
+[node name="MarketPlaza" parent="." instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -30.0, 0, -32.0)
+
+[node name="MarketStreetEast" parent="." instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.0, 0, -32.0)
+
+[node name="MarketStreetSouth" parent="." instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -21.0, 0, -20.0)
+
+[node name="Bakery" parent="." instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.0, 0, -44.5)
+
+[node name="Restaurant" parent="." instance=ExtResource("4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -36.0, 0, -44.5)
+
+[node name="GeneralStore" parent="." instance=ExtResource("5")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -44.5, 0, -32.0)
+
+[node name="GroceryStore" parent="." instance=ExtResource("6")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -36.0, 0, -20.5)
+
+[node name="FlowerShop" parent="." instance=ExtResource("7")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -14.5, 0, -23.0)
+
+[node name="Bench1" parent="." instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -30.0, 0, -36.5)
+
+[node name="Lamp1" parent="." instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.0, 0, -26.0)
+
+[node name="Lamp2" parent="." instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -37.0, 0, -26.0)
+
+[node name="Flower1" parent="." instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.5, 0, -22.0)
+
+[node name="Flower2" parent="." instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.5, 0, -25.0)
+
+[node name="Tree1" parent="." instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -46.5, 0, -44.0)

@@ -1,0 +1,49 @@
+[gd_scene load_steps=6 format=3]
+
+[sub_resource type="StandardMaterial3D" id="1"]
+albedo_color = Color(0.42, 0.28, 0.18, 1)
+roughness = 0.9
+
+[sub_resource type="CylinderMesh" id="2"]
+material = SubResource("1")
+top_radius = 0.22
+bottom_radius = 0.34
+height = 2.4
+radial_segments = 8
+
+[sub_resource type="StandardMaterial3D" id="3"]
+albedo_color = Color(0.28, 0.62, 0.30, 1)
+roughness = 0.85
+
+[sub_resource type="SphereMesh" id="4"]
+material = SubResource("3")
+radius = 1.45
+height = 2.3
+radial_segments = 10
+rings = 6
+
+[sub_resource type="CylinderShape3D" id="5"]
+radius = 0.45
+height = 2.4
+
+[node name="StylizedTree" type="StaticBody3D"]
+
+[node name="Trunk" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, 0)
+mesh = SubResource("2")
+
+[node name="CanopyMain" type="MeshInstance3D" parent="."]
+transform = Transform3D(1.15, 0, 0, 0, 0.95, 0, 0, 0, 1.15, 0, 3.1, 0)
+mesh = SubResource("4")
+
+[node name="CanopySide" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.78, 0, 0, 0, 0.72, 0, 0, 0, 0.78, 0.75, 2.75, 0.35)
+mesh = SubResource("4")
+
+[node name="CanopyTop" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.68, 0, 0, 0, 0.65, 0, 0, 0, 0.68, -0.45, 3.65, -0.25)
+mesh = SubResource("4")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, 0)
+shape = SubResource("5")

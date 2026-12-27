@@ -1,0 +1,64 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/environment/paths/FloorFlagstone4x4.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/environment/paths/PathStoneStraight.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/environment/props/VillageBench.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/environment/props/StreetLamp.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/environment/vegetation/StylizedTree.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/environment/vegetation/FlowerCluster.tscn" id="6"]
+
+[node name="CommunityPark" type="Node3D"]
+
+[node name="ParkPathN" parent="." instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0, 20.5)
+
+[node name="FestivalStagePad" parent="." instance=ExtResource("1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 34.0)
+
+[node name="BenchN" parent="." instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.5, 0, 25.0)
+
+[node name="BenchS" parent="." instance=ExtResource("3")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 6.5, 0, 43.0)
+
+[node name="BenchW" parent="." instance=ExtResource("3")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -10.5, 0, 34.0)
+
+[node name="BenchE" parent="." instance=ExtResource("3")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 10.5, 0, 34.0)
+
+[node name="Lamp1" parent="." instance=ExtResource("4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.0, 0, 26.0)
+
+[node name="Lamp2" parent="." instance=ExtResource("4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.0, 0, 26.0)
+
+[node name="Lamp3" parent="." instance=ExtResource("4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.0, 0, 42.0)
+
+[node name="Lamp4" parent="." instance=ExtResource("4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.0, 0, 42.0)
+
+[node name="Tree1" parent="." instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.0, 0, 22.0)
+
+[node name="Tree2" parent="." instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.0, 0, 22.0)
+
+[node name="Tree3" parent="." instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.0, 0, 46.0)
+
+[node name="Tree4" parent="." instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.0, 0, 46.0)
+
+[node name="Flower1" parent="." instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.5, 0, 29.0)
+
+[node name="Flower2" parent="." instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5, 0, 29.0)
+
+[node name="Flower3" parent="." instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.5, 0, 39.0)
+
+[node name="Flower4" parent="." instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5, 0, 39.0)

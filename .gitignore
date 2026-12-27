@@ -1,9 +1,18 @@
-# Godot 4.x generated cache
+# Godot 4+ specific ignores
 .godot/
-
-# Original large asset archives (>100MB GitHub limit; preserved locally in assets/)
-assets/*.zip
+*.translation
 
 # OS files
 .DS_Store
 Thumbs.db
+
+# Exported builds & local backups
+builds/
+backups/
+*.apk
+*.aab
+*.ipa
+
+# Large source archive (>100MB GitHub limit)
+assets/Hortus-Lyrae-Assets-02-Buildings-v1.0.zip
+assets/source_archives/Hortus-Lyrae-Assets-02-Buildings-v1.0.zip
