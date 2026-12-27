@@ -3,9 +3,11 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://fvqx17n6134l"
-path="res://.godot/imported/anime-woman-character_diffuse.jpg-3ca86c26143f8879ea4c38d787ee44ef.ctex"
+path.s3tc="res://.godot/imported/anime-woman-character_diffuse.jpg-3ca86c26143f8879ea4c38d787ee44ef.s3tc.ctex"
+path.etc2="res://.godot/imported/anime-woman-character_diffuse.jpg-3ca86c26143f8879ea4c38d787ee44ef.etc2.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "9fa2270d8d5e988912c1f0c2a40c9b81"
@@ -14,11 +16,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/anime-woman-character_diffuse.jpg"
-dest_files=["res://.godot/imported/anime-woman-character_diffuse.jpg-3ca86c26143f8879ea4c38d787ee44ef.ctex"]
+dest_files=["res://.godot/imported/anime-woman-character_diffuse.jpg-3ca86c26143f8879ea4c38d787ee44ef.s3tc.ctex", "res://.godot/imported/anime-woman-character_diffuse.jpg-3ca86c26143f8879ea4c38d787ee44ef.etc2.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7
@@ -43,4 +45,4 @@ process/normal_map_invert_y=false
 process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
-detect_3d/compress_to=1
+detect_3d/compress_to=0

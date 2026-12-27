@@ -1,0 +1,122 @@
+{
+  "quests": [
+    {
+      "id": "quest_aiko_garden",
+      "npc_id": "aiko",
+      "title": "Petals Behind the Shop",
+      "description": "Speak with Yuna about wildflowers and report back to Aiko to plan the restored flower bed.",
+      "objectives": [
+        {"id": "talk_yuna", "type": "flag", "flag": "aiko_yuna_flowers", "text": "Ask Yuna about wildflower seeds"},
+        {"id": "return_aiko", "type": "flag", "flag": "quest_aiko_garden_done", "text": "Share the plan with Aiko"}
+      ],
+      "reward_friendship": 20,
+      "reward_flag": "aiko_garden_restored"
+    },
+    {
+      "id": "quest_haru_recipe",
+      "npc_id": "haru",
+      "title": "The Hearth-Bread Note",
+      "description": "Check with Sora for Haru's grandfather's old bakery note and bring word back to Haru.",
+      "objectives": [
+        {"id": "ask_sora", "type": "flag", "flag": "haru_recipe_found", "text": "Ask Sora about the old bakery ledger"},
+        {"id": "return_haru", "type": "flag", "flag": "quest_haru_recipe_done", "text": "Return the recipe memory to Haru"}
+      ],
+      "reward_friendship": 20,
+      "reward_flag": "haru_recipe_preserved"
+    },
+    {
+      "id": "quest_mei_tea",
+      "npc_id": "mei",
+      "title": "Lantern Tea Tradition",
+      "description": "Help Mei recall who used to bring chamomile to the café by speaking with Aiko.",
+      "objectives": [
+        {"id": "ask_aiko", "type": "flag", "flag": "mei_chamomile_note", "text": "Ask Aiko about the café's chamomile"},
+        {"id": "return_mei", "type": "flag", "flag": "quest_mei_tea_done", "text": "Tell Mei about the tea tradition"}
+      ],
+      "reward_friendship": 20,
+      "reward_flag": "mei_tea_revived"
+    },
+    {
+      "id": "quest_ren_keepsake",
+      "npc_id": "ren",
+      "title": "Cedar Keepsake",
+      "description": "Visit Grandma's House porch and let Ren know what needs mending on the cedar keepsake box.",
+      "objectives": [
+        {"id": "return_ren", "type": "flag", "flag": "quest_ren_keepsake_done", "text": "Confirm the keepsake repair with Ren"}
+      ],
+      "reward_friendship": 20,
+      "reward_flag": "ren_keepsake_repaired"
+    },
+    {
+      "id": "quest_yuna_garden",
+      "npc_id": "yuna",
+      "title": "Seeds for the Park",
+      "description": "Help Yuna gather encouragement from Emi for a shared community garden.",
+      "objectives": [
+        {"id": "ask_emi", "type": "flag", "flag": "yuna_park_approved", "text": "Check with Emi about park space"},
+        {"id": "return_yuna", "type": "flag", "flag": "quest_yuna_garden_done", "text": "Report back to Yuna"}
+      ],
+      "reward_friendship": 20,
+      "reward_flag": "yuna_community_garden"
+    },
+    {
+      "id": "quest_kenji_pier",
+      "npc_id": "kenji",
+      "title": "Echoes at the Stone Pier",
+      "description": "Ask Taro about the old river lanterns and share what you learn with Kenji.",
+      "objectives": [
+        {"id": "ask_taro", "type": "flag", "flag": "kenji_pier_story", "text": "Ask Taro about the river pier"},
+        {"id": "return_kenji", "type": "flag", "flag": "quest_kenji_pier_done", "text": "Share the story with Kenji"}
+      ],
+      "reward_friendship": 20,
+      "reward_flag": "kenji_pier_remembered"
+    },
+    {
+      "id": "quest_sora_records",
+      "npc_id": "sora",
+      "title": "The Village Ledger",
+      "description": "Help Sora verify old festival supply records with Emi.",
+      "objectives": [
+        {"id": "ask_emi", "type": "flag", "flag": "sora_ledger_checked", "text": "Ask Emi about old festival crates"},
+        {"id": "return_sora", "type": "flag", "flag": "quest_sora_records_done", "text": "Update Sora's ledger"}
+      ],
+      "reward_friendship": 20,
+      "reward_flag": "sora_records_organized"
+    },
+    {
+      "id": "quest_hana_memories",
+      "npc_id": "hana",
+      "title": "Pages of Hiraya",
+      "description": "Collect a favorite memory from Mei and bring it to Hana's memory book.",
+      "objectives": [
+        {"id": "ask_mei", "type": "flag", "flag": "hana_mei_memory", "text": "Hear Mei's favorite memory"},
+        {"id": "return_hana", "type": "flag", "flag": "quest_hana_memories_done", "text": "Share the memory with Hana"}
+      ],
+      "reward_friendship": 20,
+      "reward_flag": "hana_book_updated"
+    },
+    {
+      "id": "quest_taro_past",
+      "npc_id": "taro",
+      "title": "Grandma's Old Promise",
+      "description": "Listen to Taro's story about why Grandma left Hiraya and deliver her message of peace.",
+      "objectives": [
+        {"id": "hear_taro", "type": "flag", "flag": "taro_hint_revealed", "text": "Speak honestly with Taro"},
+        {"id": "resolve_taro", "type": "flag", "flag": "quest_taro_past_done", "text": "Reassure Taro about Grandma's wish"}
+      ],
+      "reward_friendship": 25,
+      "reward_flag": "grandma_secret_found"
+    },
+    {
+      "id": "quest_emi_festival",
+      "npc_id": "emi",
+      "title": "Lanterns in the Park",
+      "description": "Help Emi confirm that the village is ready to light the Festival of Memories again.",
+      "objectives": [
+        {"id": "confirm_emi", "type": "flag", "flag": "quest_emi_festival_done", "text": "Help Emi finalize the festival"}
+      ],
+      "reward_friendship": 25,
+      "reward_flag": "festival_completed"
+    }
+  ]
+}

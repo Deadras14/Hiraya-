@@ -1,4 +1,4 @@
-[gd_scene load_steps=25 format=3]
+[gd_scene load_steps=27 format=3]
 
 [ext_resource type="PackedScene" path="res://scenes/world/village/VillageCenter.tscn" id="1"]
 [ext_resource type="PackedScene" path="res://scenes/world/village/ResidentialDistrict.tscn" id="2"]
@@ -9,6 +9,8 @@
 [ext_resource type="Shader" path="res://shaders/cozy_water.gdshader" id="7"]
 [ext_resource type="PackedScene" path="res://scenes/characters/player/Player.tscn" id="8"]
 [ext_resource type="PackedScene" path="res://scenes/ui/MobileControls.tscn" id="9"]
+[ext_resource type="Script" path="res://scripts/npc/village_npc_spawner.gd" id="10"]
+[ext_resource type="PackedScene" path="res://scenes/ui/DialogueUI.tscn" id="11"]
 
 [sub_resource type="ProceduralSkyMaterial" id="1"]
 sky_top_color = Color(0.36, 0.66, 0.94, 1)
@@ -191,3 +193,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, 6.0)
 
 [node name="MobileControls" parent="." instance=ExtResource("9")]
 player_path = NodePath("../Player")
+
+[node name="VillageNPCs" type="Node3D" parent="."]
+script = ExtResource("10")
+
+[node name="DialogueUI" parent="." instance=ExtResource("11")]

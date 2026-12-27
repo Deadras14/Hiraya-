@@ -1,0 +1,69 @@
+{
+  "chapters": [
+    {
+      "id": 1,
+      "key": "ch1_last_letter",
+      "title": "Chapter 1 — The Last Letter",
+      "summary": "You arrive at Grandma's house in Hiraya and read her final letter asking you to care for the home and reconnect the village.",
+      "unlock_flags": [],
+      "min_quests_completed": 0
+    },
+    {
+      "id": 2,
+      "key": "ch2_familiar_faces",
+      "title": "Chapter 2 — Familiar Faces",
+      "summary": "You meet the residents of Hiraya and hear their first warm—and guarded—memories of Grandma.",
+      "unlock_flags": ["met_three_villagers"],
+      "min_quests_completed": 0
+    },
+    {
+      "id": 3,
+      "key": "ch3_memories_of_hiraya",
+      "title": "Chapter 3 — Memories of Hiraya",
+      "summary": "Through small acts of kindness, villagers begin sharing old recipes, letters, and stories of happier seasons.",
+      "unlock_flags": [],
+      "min_quests_completed": 2
+    },
+    {
+      "id": 4,
+      "key": "ch4_forgotten_gathering",
+      "title": "Chapter 4 — The Forgotten Gathering Place",
+      "summary": "The Community Park and old café traditions hint at a bond that once held the whole village together.",
+      "unlock_flags": ["visited_community_park"],
+      "min_quests_completed": 3
+    },
+    {
+      "id": 5,
+      "key": "ch5_village_divided",
+      "title": "Chapter 5 — A Village Divided",
+      "summary": "Taro and Sora reveal an old disagreement that quietly drifted friends apart years ago.",
+      "unlock_flags": ["taro_hint_revealed"],
+      "min_quests_completed": 5
+    },
+    {
+      "id": 6,
+      "key": "ch6_grandmas_promise",
+      "title": "Chapter 6 — Grandma's Promise",
+      "summary": "You discover why Grandma left Hiraya—and the promise she hoped someone would help fulfill.",
+      "unlock_flags": ["grandma_secret_found"],
+      "min_quests_completed": 7
+    },
+    {
+      "id": 7,
+      "key": "ch7_festival_of_memories",
+      "title": "Chapter 7 — The Festival of Memories",
+      "summary": "With Emi and the whole village helping, lanterns rise once more above the Community Park.",
+      "unlock_flags": ["festival_ready"],
+      "min_quests_completed": 9
+    },
+    {
+      "id": 8,
+      "key": "ch8_new_beginning",
+      "title": "Chapter 8 — A New Beginning",
+      "summary": "Hiraya's heart beats again, and Grandma's house stands as a welcoming home for new seasons.",
+      "unlock_flags": ["festival_completed"],
+      "min_quests_completed": 10
+    }
+  ],
+  "grandmas_letter": "My dear grandchild,\n\nIf you are reading this, you have finally arrived at the cedar house in Hiraya. The roof may creak a little, and the garden may be overgrown, yet this village still holds the warmest memories of my life.\n\nYears ago, Hiraya was a place where neighbors lingered by the river and shared lanterns in the park. Somewhere along the way, quiet misunderstandings pulled us apart. Please look after the house—and when you are ready, listen to the people who live here.\n\nWith all my love,\nGrandma"
+}

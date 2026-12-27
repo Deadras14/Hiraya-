@@ -17,6 +17,13 @@ run/main_scene="res://scenes/world/village/Village.tscn"
 config/features=PackedStringArray("4.8", "Mobile")
 config/icon="res://icon.svg"
 
+[autoload]
+
+StoryManager="*res://scripts/story/story_manager.gd"
+RelationshipManager="*res://scripts/relationships/relationship_manager.gd"
+QuestManager="*res://scripts/quests/quest_manager.gd"
+DialogueManager="*res://scripts/dialogue/dialogue_manager.gd"
+
 [display]
 
 window/size/viewport_width=1280

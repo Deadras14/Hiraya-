@@ -1,0 +1,320 @@
+{
+  "dialogues": {
+    "dlg_aiko": {
+      "speaker": "Aiko",
+      "nodes": {
+        "start": {
+          "text": "Welcome to Hiraya! You have your grandmother's kind eyes. She used to stop by my flower stand every morning just to smell the jasmine.",
+          "choices": [
+            {"text": "I want to restore the flower bed behind your shop.", "next": "offer_quest", "set_flag": "met_three_villagers"},
+            {"text": "Do you remember Mei's chamomile tea?", "next": "mei_hint", "requires_quest": "quest_mei_tea"},
+            {"text": "Just saying hello!", "next": "casual", "friendship": 5}
+          ]
+        },
+        "offer_quest": {
+          "text": "Really? If you ask Yuna what wildflower seeds she saved, we can plan the whole flower bed together!",
+          "start_quest": "quest_aiko_garden",
+          "choices": [
+            {"text": "Yuna already shared her seed notes with me.", "next": "complete_quest", "requires_flag": "aiko_yuna_flowers"},
+            {"text": "I'll go ask Yuna!", "next": "end"}
+          ]
+        },
+        "complete_quest": {
+          "text": "Oh, these wildflower notes are wonderful! Thank you—it feels like Hiraya is blooming again.",
+          "set_flag": "quest_aiko_garden_done",
+          "complete_quest": "quest_aiko_garden",
+          "friendship": 10,
+          "choices": [{"text": "Glad I could help!", "next": "end"}]
+        },
+        "mei_hint": {
+          "text": "Of course! I used to dry chamomile bundles for Mei's evening café gatherings. Tell her I still have a jar waiting!",
+          "set_flag": "mei_chamomile_note",
+          "choices": [{"text": "I'll let Mei know.", "next": "end"}]
+        },
+        "casual": {
+          "text": "Take your time exploring the village. Every corner has a story waiting.",
+          "choices": [{"text": "See you soon.", "next": "end"}]
+        }
+      }
+    },
+    "dlg_haru": {
+      "speaker": "Haru",
+      "nodes": {
+        "start": {
+          "text": "Morning! Nothing beats the smell of warm bread—well, except maybe when the whole street used to line up outside the bakery.",
+          "choices": [
+            {"text": "Can I help with your family bakery?", "next": "offer_quest", "set_flag": "met_three_villagers"},
+            {"text": "Just visiting!", "next": "end", "friendship": 5}
+          ]
+        },
+        "offer_quest": {
+          "text": "I lost a page of my grandfather's hearth-bread notes. Sora keeps old ledgers at the general store—could you ask her?",
+          "start_quest": "quest_haru_recipe",
+          "choices": [
+            {"text": "Sora found the ledger note for you!", "next": "complete_quest", "requires_flag": "haru_recipe_found"},
+            {"text": "I'll check with Sora.", "next": "end"}
+          ]
+        },
+        "complete_quest": {
+          "text": "You found it! Look at that honeyed crust ratio—thank you so much!",
+          "set_flag": "quest_haru_recipe_done",
+          "complete_quest": "quest_haru_recipe",
+          "friendship": 10,
+          "choices": [{"text": "Happy baking, Haru!", "next": "end"}]
+        }
+      }
+    },
+    "dlg_mei": {
+      "speaker": "Mei",
+      "nodes": {
+        "start": {
+          "text": "Please, take a breath. Your grandmother often sat by my café window when the evening breeze rolled in from the river.",
+          "choices": [
+            {"text": "I'd love to help revive your café tradition.", "next": "offer_quest"},
+            {"text": "Hana asked for one of your memories of Hiraya.", "next": "hana_memory", "requires_quest": "quest_hana_memories"},
+            {"text": "Just enjoying the quiet.", "next": "end", "friendship": 5}
+          ]
+        },
+        "offer_quest": {
+          "text": "We used to serve chamomile tea under paper lanterns. If Aiko still has dried chamomile, we could begin again.",
+          "start_quest": "quest_mei_tea",
+          "choices": [
+            {"text": "Aiko has a jar of chamomile ready for you.", "next": "complete_quest", "requires_flag": "mei_chamomile_note"},
+            {"text": "I'll ask Aiko right away.", "next": "end"}
+          ]
+        },
+        "complete_quest": {
+          "text": "Thank you. Tonight I'll light the lantern by the door again.",
+          "set_flag": "quest_mei_tea_done",
+          "complete_quest": "quest_mei_tea",
+          "friendship": 10,
+          "choices": [{"text": "I'll be there!", "next": "end"}]
+        },
+        "hana_memory": {
+          "text": "Tell Hana I remember how the whole village shared umbrellas on rainy market nights—nobody ever walked home alone.",
+          "set_flag": "hana_mei_memory",
+          "choices": [{"text": "That's a lovely memory.", "next": "end"}]
+        }
+      }
+    },
+    "dlg_ren": {
+      "speaker": "Ren",
+      "nodes": {
+        "start": {
+          "text": "Your grandmother's cedar house has good bones. I helped her mend the front porch years ago.",
+          "choices": [
+            {"text": "I found a cracked cedar keepsake box inside.", "next": "offer_quest"},
+            {"text": "Thanks for looking after the house.", "next": "end", "friendship": 5}
+          ]
+        },
+        "offer_quest": {
+          "text": "Bring word whenever you're ready—I saved matching cedar planks just in case.",
+          "start_quest": "quest_ren_keepsake",
+          "choices": [
+            {"text": "Please mend the keepsake box, Ren.", "next": "complete_quest"},
+            {"text": "Maybe later.", "next": "end"}
+          ]
+        },
+        "complete_quest": {
+          "text": "Done. Smooth as the day your grandmother carved it.",
+          "set_flag": "quest_ren_keepsake_done",
+          "complete_quest": "quest_ren_keepsake",
+          "friendship": 10,
+          "choices": [{"text": "Thank you, Ren.", "next": "end"}]
+        }
+      }
+    },
+    "dlg_yuna": {
+      "speaker": "Yuna",
+      "nodes": {
+        "start": {
+          "text": "Hi! I'm Yuna! Did you see the cherry blossoms by Grandma's house? Everything grows brighter when neighbors help!",
+          "choices": [
+            {"text": "Aiko asked about your wildflower seeds.", "next": "aiko_seeds", "requires_quest": "quest_aiko_garden"},
+            {"text": "Tell me about your community garden idea!", "next": "offer_quest"},
+            {"text": "Keep up the great work!", "next": "end", "friendship": 5}
+          ]
+        },
+        "aiko_seeds": {
+          "text": "Yay! Tell Aiko I saved cosmos, chamomile, and sun-clover seeds for her shop!",
+          "set_flag": "aiko_yuna_flowers",
+          "choices": [{"text": "I'll tell Aiko!", "next": "end"}]
+        },
+        "offer_quest": {
+          "text": "I want to plant a shared garden in the Community Park! Could you ask Emi if there's space near the festival plaza?",
+          "start_quest": "quest_yuna_garden",
+          "choices": [
+            {"text": "Emi approved the park garden corner!", "next": "complete_quest", "requires_flag": "yuna_park_approved"},
+            {"text": "I'll ask Emi!", "next": "end"}
+          ]
+        },
+        "complete_quest": {
+          "text": "Woohoo! Soon everyone in Hiraya will have fresh herbs and flowers to share!",
+          "set_flag": "quest_yuna_garden_done",
+          "complete_quest": "quest_yuna_garden",
+          "friendship": 10,
+          "choices": [{"text": "Can't wait to see it!", "next": "end"}]
+        }
+      }
+    },
+    "dlg_kenji": {
+      "speaker": "Kenji",
+      "nodes": {
+        "start": {
+          "text": "The river remembers everything that drifts past the bridge. Good to see someone walking the banks again.",
+          "choices": [
+            {"text": "What's the story behind the old stone pier?", "next": "offer_quest"},
+            {"text": "Tight lines, Kenji.", "next": "end", "friendship": 5}
+          ]
+        },
+        "offer_quest": {
+          "text": "Taro used to launch paper lanterns from that pier with your grandmother. If you ask him, maybe he'll tell you.",
+          "start_quest": "quest_kenji_pier",
+          "choices": [
+            {"text": "Taro told me about the autumn lantern launches.", "next": "complete_quest", "requires_flag": "kenji_pier_story"},
+            {"text": "I'll talk to Taro.", "next": "end"}
+          ]
+        },
+        "complete_quest": {
+          "text": "So he still remembers. Maybe we'll float lanterns there again this year.",
+          "set_flag": "quest_kenji_pier_done",
+          "complete_quest": "quest_kenji_pier",
+          "friendship": 10,
+          "choices": [{"text": "I hope so too.", "next": "end"}]
+        }
+      }
+    },
+    "dlg_sora": {
+      "speaker": "Sora",
+      "nodes": {
+        "start": {
+          "text": "Welcome to the general store! Need nails, flour, or local gossip? I keep careful records of all three.",
+          "choices": [
+            {"text": "Haru asked about an old bakery ledger.", "next": "haru_ledger", "requires_quest": "quest_haru_recipe"},
+            {"text": "Need help organizing the village records?", "next": "offer_quest"},
+            {"text": "Just browsing!", "next": "end", "friendship": 5}
+          ]
+        },
+        "haru_ledger": {
+          "text": "Aha! Found it tucked behind the 2018 flour invoices! Tell Haru the honey-fig ratio is safe.",
+          "set_flag": "haru_recipe_found",
+          "choices": [{"text": "Haru will be thrilled!", "next": "end"}]
+        },
+        "offer_quest": {
+          "text": "I'm missing the count of old festival lantern crates. Could you ask Emi if she has them?",
+          "start_quest": "quest_sora_records",
+          "choices": [
+            {"text": "Emi confirmed all twelve lantern crates are intact!", "next": "complete_quest", "requires_flag": "sora_ledger_checked"},
+            {"text": "I'll check with Emi.", "next": "end"}
+          ]
+        },
+        "complete_quest": {
+          "text": "Twelve crates! My ledger finally balances. Thank you!",
+          "set_flag": "quest_sora_records_done",
+          "complete_quest": "quest_sora_records",
+          "friendship": 10,
+          "choices": [{"text": "Anytime, Sora!", "next": "end"}]
+        }
+      }
+    },
+    "dlg_hana": {
+      "speaker": "Hana",
+      "nodes": {
+        "start": {
+          "text": "Hello! I'm gathering stories so the younger generation never forgets how Hiraya came together.",
+          "choices": [
+            {"text": "Can I help you collect village memories?", "next": "offer_quest"},
+            {"text": "Keep preserving those stories!", "next": "end", "friendship": 5}
+          ]
+        },
+        "offer_quest": {
+          "text": "Would you ask Mei at the café for one of her favorite memories of old Hiraya?",
+          "start_quest": "quest_hana_memories",
+          "choices": [
+            {"text": "Mei told me about neighbors sharing umbrellas on market nights.", "next": "complete_quest", "requires_flag": "hana_mei_memory"},
+            {"text": "I'll ask Mei.", "next": "end"}
+          ]
+        },
+        "complete_quest": {
+          "text": "What a tender memory. I'll write it on the very first page.",
+          "set_flag": "quest_hana_memories_done",
+          "complete_quest": "quest_hana_memories",
+          "friendship": 10,
+          "choices": [{"text": "It belongs there.", "next": "end"}]
+        }
+      }
+    },
+    "dlg_taro": {
+      "speaker": "Taro",
+      "nodes": {
+        "start": {
+          "text": "...You walk the same path your grandmother used to take. Don't mind an old man's quiet.",
+          "choices": [
+            {"text": "Kenji asked about the old river lanterns at the pier.", "next": "kenji_story", "requires_quest": "quest_kenji_pier"},
+            {"text": "Why did Grandma leave Hiraya, Taro?", "next": "offer_quest"},
+            {"text": "Wishing you a peaceful day.", "next": "end", "friendship": 5}
+          ]
+        },
+        "kenji_story": {
+          "text": "Tell Kenji we used to float cedar lanterns after every harvest... until the year the festival stopped.",
+          "set_flag": "kenji_pier_story",
+          "choices": [{"text": "I'll tell him.", "next": "end"}]
+        },
+        "offer_quest": {
+          "text": "Years ago, we argued over whether to modernize the plaza or keep the old trees. Neither of us apologized in time. She left hoping the village would heal.",
+          "set_flag": "taro_hint_revealed",
+          "start_quest": "quest_taro_past",
+          "choices": [
+            {"text": "Her letter said she never stopped loving Hiraya—and she hoped we'd reconnect.", "next": "complete_quest"}
+          ]
+        },
+        "complete_quest": {
+          "text": "...She always was wiser than me. Thank you for bringing her words home.",
+          "set_flag": "quest_taro_past_done",
+          "complete_quest": "quest_taro_past",
+          "friendship": 15,
+          "choices": [{"text": "Come to the park whenever you're ready.", "next": "end"}]
+        }
+      }
+    },
+    "dlg_emi": {
+      "speaker": "Emi",
+      "nodes": {
+        "start": {
+          "text": "Welcome to Hiraya! I'm Emi, and I'm determined to bring the Festival of Memories back to the Community Park!",
+          "choices": [
+            {"text": "Yuna wants to plant a community garden in the park.", "next": "yuna_ok", "requires_quest": "quest_yuna_garden"},
+            {"text": "Sora asked about the old festival lantern crates.", "next": "sora_ok", "requires_quest": "quest_sora_records"},
+            {"text": "How can I help with the festival?", "next": "offer_quest"},
+            {"text": "Good luck, Emi!", "next": "end", "friendship": 5}
+          ]
+        },
+        "yuna_ok": {
+          "text": "Tell Yuna she has my full blessing! Flowers in the park will make the festival shine!",
+          "set_flag": "yuna_park_approved",
+          "choices": [{"text": "I'll tell Yuna!", "next": "end"}]
+        },
+        "sora_ok": {
+          "text": "Tell Sora all twelve lantern crates are stored safe and dry behind the park!",
+          "set_flag": "sora_ledger_checked",
+          "choices": [{"text": "Sora will be relieved!", "next": "end"}]
+        },
+        "offer_quest": {
+          "text": "Once neighbors start talking again, we'll be ready to light the lanterns in the Community Park!",
+          "start_quest": "quest_emi_festival",
+          "set_flag": "festival_ready",
+          "choices": [
+            {"text": "Let's light the Festival of Memories together!", "next": "complete_quest"}
+          ]
+        },
+        "complete_quest": {
+          "text": "The Festival of Memories is officially back on! Thank you for bringing Hiraya together!",
+          "set_flag": "quest_emi_festival_done",
+          "complete_quest": "quest_emi_festival",
+          "friendship": 15,
+          "choices": [{"text": "To a new beginning!", "next": "end"}]
+        }
+      }
+    }
+  }
+}
