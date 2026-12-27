@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=3]
+[gd_scene load_steps=13 format=3]
 
 [ext_resource type="PackedScene" path="res://scenes/environment/paths/PathStoneStraight.tscn" id="1"]
 [ext_resource type="PackedScene" path="res://scenes/environment/buildings/BuildingLodgeHouse.tscn" id="2"]
@@ -11,6 +11,8 @@
 [ext_resource type="PackedScene" path="res://scenes/environment/vegetation/FlowerCluster.tscn" id="9"]
 [ext_resource type="PackedScene" path="res://scenes/environment/vegetation/StylizedTree.tscn" id="10"]
 [ext_resource type="PackedScene" path="res://assets/environment/japanese_village_nature/GLB/SM_Wafu_Sakura_Bloom_01.glb" id="11"]
+[ext_resource type="PackedScene" path="res://scenes/farming/FarmPlot.tscn" id="12"]
+[ext_resource type="PackedScene" path="res://scenes/gathering/GatherableNode.tscn" id="13"]
 
 [node name="ResidentialDistrict" type="Node3D"]
 
@@ -84,3 +86,42 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.2, 0, -5.2)
 
 [node name="GrandmasGardenFlower2" parent="GrandmasHouseLandmarks" instance=ExtResource("9")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.8, 0, -5.2)
+
+[node name="GrandmasGardenPlots" type="Node3D" parent="."]
+
+[node name="Plot1" parent="GrandmasGardenPlots" instance=ExtResource("12")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.5, 0, -6.5)
+plot_id = "grandma_plot_1"
+
+[node name="Plot2" parent="GrandmasGardenPlots" instance=ExtResource("12")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.8, 0, -6.5)
+plot_id = "grandma_plot_2"
+
+[node name="Plot3" parent="GrandmasGardenPlots" instance=ExtResource("12")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.5, 0, -4.8)
+plot_id = "grandma_plot_3"
+
+[node name="Plot4" parent="GrandmasGardenPlots" instance=ExtResource("12")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.8, 0, -4.8)
+plot_id = "grandma_plot_4"
+
+[node name="Plot5" parent="GrandmasGardenPlots" instance=ExtResource("12")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.1, 0, -6.5)
+plot_id = "grandma_plot_5"
+required_garden_tier = 2
+
+[node name="Plot6" parent="GrandmasGardenPlots" instance=ExtResource("12")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.1, 0, -4.8)
+plot_id = "grandma_plot_6"
+required_garden_tier = 2
+
+[node name="WildflowersGather" parent="GrandmasGardenPlots" instance=ExtResource("13")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.2, 0, -4.2)
+resource_id = "res_wildflowers"
+display_name = "Wildflowers"
+
+[node name="HerbGather" parent="GrandmasGardenPlots" instance=ExtResource("13")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.5, 0, -4.2)
+resource_id = "res_herb"
+display_name = "Chamomile Herb"
+tint_color = Color(0.95, 0.92, 0.65, 1)

@@ -1,0 +1,42 @@
+{
+  "items": [
+    {"id": "tool_hoe", "name": "Garden Hoe", "category": "tools", "type": "tool", "stack_limit": 1, "description": "Prepares empty garden soil for planting."},
+    {"id": "tool_watering_can", "name": "Watering Can", "category": "tools", "type": "tool", "stack_limit": 1, "description": "Waters planted plots so crops can grow."},
+    {"id": "tool_sickle", "name": "Harvest Sickle", "category": "tools", "type": "tool", "stack_limit": 1, "description": "Harvests mature crops and flowers cleanly."},
+    {"id": "tool_basket", "name": "Gathering Basket", "category": "tools", "type": "tool", "stack_limit": 1, "description": "Collects wildflowers, herbs, berries, and wood."},
+
+    {"id": "seed_carrot", "name": "Carrot Seeds", "category": "seeds", "type": "seed", "stack_limit": 99, "description": "Crisp orange root vegetable."},
+    {"id": "seed_tomato", "name": "Tomato Seeds", "category": "seeds", "type": "seed", "stack_limit": 99, "description": "Sun-ripened village tomatoes."},
+    {"id": "seed_cabbage", "name": "Cabbage Seeds", "category": "seeds", "type": "seed", "stack_limit": 99, "description": "Leafy green garden cabbage."},
+    {"id": "seed_potato", "name": "Potato Tubers", "category": "seeds", "type": "seed", "stack_limit": 99, "description": "Hearty earth potatoes."},
+    {"id": "seed_strawberry", "name": "Strawberry Runners", "category": "seeds", "type": "seed", "stack_limit": 99, "description": "Sweet red berries."},
+    {"id": "seed_pumpkin", "name": "Pumpkin Seeds", "category": "seeds", "type": "seed", "stack_limit": 99, "description": "Cozy autumn pumpkin."},
+    {"id": "seed_radish", "name": "Radish Seeds", "category": "seeds", "type": "seed", "stack_limit": 99, "description": "Fast-growing crisp radish."},
+    {"id": "seed_corn", "name": "Corn Kernels", "category": "seeds", "type": "seed", "stack_limit": 99, "description": "Golden sweet corn."},
+    {"id": "seed_sunflower", "name": "Sunflower Seeds", "category": "seeds", "type": "seed", "stack_limit": 99, "description": "Bright yellow sunflower."},
+    {"id": "seed_tulip", "name": "Tulip Bulbs", "category": "seeds", "type": "seed", "stack_limit": 99, "description": "Springtime garden tulip."},
+    {"id": "seed_daisy", "name": "Daisy Seeds", "category": "seeds", "type": "seed", "stack_limit": 99, "description": "Cheerful white daisy."},
+    {"id": "seed_rose", "name": "Rose Cuttings", "category": "seeds", "type": "seed", "stack_limit": 99, "description": "Fragrant crimson rose."},
+
+    {"id": "crop_carrot", "name": "Carrot", "category": "crops", "type": "crop", "stack_limit": 99, "description": "Freshly harvested carrot."},
+    {"id": "crop_tomato", "name": "Tomato", "category": "crops", "type": "crop", "stack_limit": 99, "description": "Juicy red tomato."},
+    {"id": "crop_cabbage", "name": "Cabbage", "category": "crops", "type": "crop", "stack_limit": 99, "description": "Crisp green cabbage."},
+    {"id": "crop_potato", "name": "Potato", "category": "crops", "type": "crop", "stack_limit": 99, "description": "Earthy golden potato."},
+    {"id": "crop_strawberry", "name": "Strawberry", "category": "crops", "type": "crop", "stack_limit": 99, "description": "Sweet garden strawberry."},
+    {"id": "crop_pumpkin", "name": "Pumpkin", "category": "crops", "type": "crop", "stack_limit": 99, "description": "Plump harvest pumpkin."},
+    {"id": "crop_radish", "name": "Radish", "category": "crops", "type": "crop", "stack_limit": 99, "description": "Crisp pink radish."},
+    {"id": "crop_corn", "name": "Sweet Corn", "category": "crops", "type": "crop", "stack_limit": 99, "description": "Golden ear of corn."},
+
+    {"id": "flower_sunflower", "name": "Sunflower", "category": "flowers", "type": "flower", "stack_limit": 99, "description": "Radiant sunflower bloom."},
+    {"id": "flower_tulip", "name": "Tulip", "category": "flowers", "type": "flower", "stack_limit": 99, "description": "Delicate pink tulip."},
+    {"id": "flower_daisy", "name": "Daisy", "category": "flowers", "type": "flower", "stack_limit": 99, "description": "Cheerful village daisy."},
+    {"id": "flower_rose", "name": "Rose", "category": "flowers", "type": "flower", "stack_limit": 99, "description": "Velvety garden rose."},
+
+    {"id": "res_wildflowers", "name": "Wildflowers", "category": "natural_resources", "type": "resource", "stack_limit": 99, "description": "Foraged meadow wildflowers."},
+    {"id": "res_mushroom", "name": "Forest Mushroom", "category": "natural_resources", "type": "resource", "stack_limit": 99, "description": "Earthy mushroom from the woods."},
+    {"id": "res_berry", "name": "Wild Berries", "category": "natural_resources", "type": "resource", "stack_limit": 99, "description": "Sweet berries from riverside bushes."},
+    {"id": "res_branch", "name": "Fallen Branch", "category": "natural_resources", "type": "resource", "stack_limit": 99, "description": "Useful dry wood branch."},
+    {"id": "res_stone", "name": "River Stone", "category": "natural_resources", "type": "resource", "stack_limit": 99, "description": "Smooth stone from the riverbank."},
+    {"id": "res_herb", "name": "Chamomile Herb", "category": "natural_resources", "type": "resource", "stack_limit": 99, "description": "Aromatic wild chamomile."}
+  ]
+}

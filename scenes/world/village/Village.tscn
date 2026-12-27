@@ -11,6 +11,7 @@
 [ext_resource type="PackedScene" path="res://scenes/ui/MobileControls.tscn" id="9"]
 [ext_resource type="Script" path="res://scripts/npc/village_npc_spawner.gd" id="10"]
 [ext_resource type="PackedScene" path="res://scenes/ui/DialogueUI.tscn" id="11"]
+[ext_resource type="PackedScene" path="res://scenes/ui/FarmingHUD.tscn" id="12"]
 
 [sub_resource type="ProceduralSkyMaterial" id="1"]
 sky_top_color = Color(0.36, 0.66, 0.94, 1)
@@ -198,3 +199,5 @@ player_path = NodePath("../Player")
 script = ExtResource("10")
 
 [node name="DialogueUI" parent="." instance=ExtResource("11")]
+
+[node name="FarmingHUD" parent="." instance=ExtResource("12")]

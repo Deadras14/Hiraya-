@@ -1,0 +1,16 @@
+{
+  "crops": [
+    {"id": "carrot", "name": "Carrot", "seed_id": "seed_carrot", "harvest_id": "crop_carrot", "growth_days": 3, "harvest_min": 1, "harvest_max": 2, "unlock_tier": 1, "color": [0.95, 0.52, 0.16, 1.0]},
+    {"id": "tomato", "name": "Tomato", "seed_id": "seed_tomato", "harvest_id": "crop_tomato", "growth_days": 4, "harvest_min": 2, "harvest_max": 3, "unlock_tier": 1, "color": [0.88, 0.22, 0.20, 1.0]},
+    {"id": "cabbage", "name": "Cabbage", "seed_id": "seed_cabbage", "harvest_id": "crop_cabbage", "growth_days": 4, "harvest_min": 1, "harvest_max": 1, "unlock_tier": 1, "color": [0.42, 0.74, 0.36, 1.0]},
+    {"id": "potato", "name": "Potato", "seed_id": "seed_potato", "harvest_id": "crop_potato", "growth_days": 3, "harvest_min": 2, "harvest_max": 3, "unlock_tier": 1, "color": [0.76, 0.62, 0.38, 1.0]},
+    {"id": "strawberry", "name": "Strawberry", "seed_id": "seed_strawberry", "harvest_id": "crop_strawberry", "growth_days": 4, "harvest_min": 2, "harvest_max": 4, "unlock_tier": 2, "color": [0.92, 0.24, 0.34, 1.0]},
+    {"id": "pumpkin", "name": "Pumpkin", "seed_id": "seed_pumpkin", "harvest_id": "crop_pumpkin", "growth_days": 5, "harvest_min": 1, "harvest_max": 2, "unlock_tier": 2, "color": [0.94, 0.48, 0.12, 1.0]},
+    {"id": "radish", "name": "Radish", "seed_id": "seed_radish", "harvest_id": "crop_radish", "growth_days": 2, "harvest_min": 1, "harvest_max": 2, "unlock_tier": 1, "color": [0.90, 0.34, 0.46, 1.0]},
+    {"id": "corn", "name": "Sweet Corn", "seed_id": "seed_corn", "harvest_id": "crop_corn", "growth_days": 5, "harvest_min": 2, "harvest_max": 3, "unlock_tier": 2, "color": [0.96, 0.84, 0.24, 1.0]},
+    {"id": "sunflower", "name": "Sunflower", "seed_id": "seed_sunflower", "harvest_id": "flower_sunflower", "growth_days": 3, "harvest_min": 1, "harvest_max": 2, "unlock_tier": 1, "color": [0.98, 0.82, 0.18, 1.0]},
+    {"id": "tulip", "name": "Tulip", "seed_id": "seed_tulip", "harvest_id": "flower_tulip", "growth_days": 3, "harvest_min": 1, "harvest_max": 2, "unlock_tier": 1, "color": [0.94, 0.48, 0.64, 1.0]},
+    {"id": "daisy", "name": "Daisy", "seed_id": "seed_daisy", "harvest_id": "flower_daisy", "growth_days": 2, "harvest_min": 1, "harvest_max": 2, "unlock_tier": 1, "color": [0.96, 0.95, 0.88, 1.0]},
+    {"id": "rose", "name": "Rose", "seed_id": "seed_rose", "harvest_id": "flower_rose", "growth_days": 4, "harvest_min": 1, "harvest_max": 2, "unlock_tier": 2, "color": [0.84, 0.16, 0.28, 1.0]}
+  ]
+}

@@ -1,0 +1,75 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/farming_hud.gd" id="1"]
+[ext_resource type="Theme" path="res://resources/ui/hiraya_theme.tres" id="2"]
+
+[node name="FarmingHUD" type="CanvasLayer"]
+layer = 5
+script = ExtResource("1")
+
+[node name="TopBar" type="PanelContainer" parent="."]
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 560.0
+offset_bottom = 112.0
+theme = ExtResource("2")
+
+[node name="VBox" type="VBoxContainer" parent="TopBar"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="StatusRow" type="HBoxContainer" parent="TopBar/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="StatusLabel" type="Label" parent="TopBar/VBox/StatusRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Day 1 | Garden Tier 1 | Harvests: 0"
+
+[node name="NextDayButton" type="Button" parent="TopBar/VBox/StatusRow"]
+layout_mode = 2
+text = "Next Day"
+
+[node name="ToolRow" type="HBoxContainer" parent="TopBar/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="HoeButton" type="Button" parent="TopBar/VBox/ToolRow"]
+layout_mode = 2
+text = "Hoe"
+
+[node name="WaterButton" type="Button" parent="TopBar/VBox/ToolRow"]
+layout_mode = 2
+text = "Water"
+
+[node name="SeedButton" type="Button" parent="TopBar/VBox/ToolRow"]
+layout_mode = 2
+text = "Seed: Carrot (6)"
+
+[node name="HarvestButton" type="Button" parent="TopBar/VBox/ToolRow"]
+layout_mode = 2
+text = "Harvest"
+
+[node name="ToastPanel" type="PanelContainer" parent="."]
+visible = false
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -180.0
+offset_top = 124.0
+offset_right = 180.0
+offset_bottom = 168.0
+grow_horizontal = 2
+theme = ExtResource("2")
+
+[node name="ToastLabel" type="Label" parent="ToastPanel"]
+layout_mode = 2
+text = "Harvested!"
+horizontal_alignment = 1
+
+[connection signal="pressed" from="TopBar/VBox/StatusRow/NextDayButton" to="." method="advance_day_pressed"]
+[connection signal="pressed" from="TopBar/VBox/ToolRow/HoeButton" to="." method="select_tool" binds= ["tool_hoe"]]
+[connection signal="pressed" from="TopBar/VBox/ToolRow/WaterButton" to="." method="select_tool" binds= ["tool_watering_can"]]
+[connection signal="pressed" from="TopBar/VBox/ToolRow/SeedButton" to="." method="cycle_seed"]
+[connection signal="pressed" from="TopBar/VBox/ToolRow/HarvestButton" to="." method="select_tool" binds= ["tool_sickle"]]

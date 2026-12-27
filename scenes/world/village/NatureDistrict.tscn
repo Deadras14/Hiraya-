@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=3]
+[gd_scene load_steps=12 format=3]
 
 [ext_resource type="PackedScene" path="res://scenes/environment/bridges/BridgeStoneStreet2.tscn" id="1"]
 [ext_resource type="PackedScene" path="res://scenes/environment/paths/PathStoneStraight.tscn" id="2"]
@@ -11,6 +11,7 @@
 [ext_resource type="PackedScene" path="res://scenes/environment/props/StreetLamp.tscn" id="9"]
 [ext_resource type="PackedScene" path="res://assets/environment/japanese_village_nature/GLB/SM_Wafu_Sakura_Bloom_01.glb" id="10"]
 [ext_resource type="PackedScene" path="res://assets/environment/japanese_village_nature/GLB/SM_Wafu_MossRock_M_01.glb" id="11"]
+[ext_resource type="PackedScene" path="res://scenes/gathering/GatherableNode.tscn" id="12"]
 
 [node name="NatureDistrict" type="Node3D"]
 
@@ -94,3 +95,27 @@ transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 31.8, 0, 7.2)
 
 [node name="MossRock2" parent="." instance=ExtResource("11")]
 transform = Transform3D(1.0, 0, 0, 0, 1.0, 0, 0, 0, 1.0, 39.5, 0, 4.5)
+
+[node name="MushroomGather" parent="." instance=ExtResource("12")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36.0, 0, -6.5)
+resource_id = "res_mushroom"
+display_name = "Forest Mushroom"
+tint_color = Color(0.78, 0.56, 0.38, 1)
+
+[node name="BerryGather" parent="." instance=ExtResource("12")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.0, 0, 8.5)
+resource_id = "res_berry"
+display_name = "Wild Berries"
+tint_color = Color(0.72, 0.22, 0.42, 1)
+
+[node name="BranchGather" parent="." instance=ExtResource("12")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48.0, 0, -5.0)
+resource_id = "res_branch"
+display_name = "Fallen Branch"
+tint_color = Color(0.52, 0.36, 0.22, 1)
+
+[node name="StoneGather" parent="." instance=ExtResource("12")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.5, 0, 14.5)
+resource_id = "res_stone"
+display_name = "River Stone"
+tint_color = Color(0.56, 0.60, 0.64, 1)

@@ -23,6 +23,8 @@ StoryManager="*res://scripts/story/story_manager.gd"
 RelationshipManager="*res://scripts/relationships/relationship_manager.gd"
 QuestManager="*res://scripts/quests/quest_manager.gd"
 DialogueManager="*res://scripts/dialogue/dialogue_manager.gd"
+InventoryManager="*res://scripts/inventory/inventory_manager.gd"
+FarmManager="*res://scripts/farming/farm_manager.gd"
 
 [display]
 
