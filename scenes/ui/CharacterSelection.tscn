@@ -1,8 +1,9 @@
-[gd_scene load_steps=6 format=3]
+[gd_scene load_steps=7 format=3]
 
 [ext_resource type="Script" path="res://scripts/characters/player/character_selection.gd" id="1"]
 [ext_resource type="PackedScene" path="res://assets/characters/player/female/anime-girl-in-casual-clothes_rigged.glb" id="2"]
 [ext_resource type="PackedScene" path="res://assets/characters/player/male/anime-man-character_rigged.glb" id="3"]
+[ext_resource type="Theme" path="res://resources/ui/hiraya_theme.tres" id="4"]
 
 [sub_resource type="Environment" id="1"]
 background_mode = 1
@@ -46,12 +47,13 @@ anchor_left = 0.5
 anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -260.0
-offset_top = -150.0
-offset_right = 260.0
+offset_left = -310.0
+offset_top = -170.0
+offset_right = 310.0
 offset_bottom = -20.0
 grow_horizontal = 2
 grow_vertical = 0
+theme = ExtResource("4")
 
 [node name="VBox" type="VBoxContainer" parent="UI/Panel"]
 layout_mode = 2
@@ -65,20 +67,39 @@ horizontal_alignment = 1
 [node name="Buttons" type="HBoxContainer" parent="UI/Panel/VBox"]
 layout_mode = 2
 alignment = 1
-theme_override_constants/separation = 16
+theme_override_constants/separation = 12
+
+[node name="RotateLeftButton" type="Button" parent="UI/Panel/VBox/Buttons"]
+custom_minimum_size = Vector2(44, 44)
+layout_mode = 2
+text = "<"
 
 [node name="FemaleButton" type="Button" parent="UI/Panel/VBox/Buttons"]
-custom_minimum_size = Vector2(180, 44)
+custom_minimum_size = Vector2(160, 44)
 layout_mode = 2
 text = "Main Female"
 
 [node name="MaleButton" type="Button" parent="UI/Panel/VBox/Buttons"]
-custom_minimum_size = Vector2(180, 44)
+custom_minimum_size = Vector2(160, 44)
 layout_mode = 2
 text = "Main Male"
 
-[node name="ConfirmButton" type="Button" parent="UI/Panel/VBox"]
+[node name="RotateRightButton" type="Button" parent="UI/Panel/VBox/Buttons"]
+custom_minimum_size = Vector2(44, 44)
+layout_mode = 2
+text = ">"
+
+[node name="ActionRow" type="HBoxContainer" parent="UI/Panel/VBox"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 14
+
+[node name="ReturnButton" type="Button" parent="UI/Panel/VBox/ActionRow"]
+custom_minimum_size = Vector2(120, 44)
+layout_mode = 2
+text = "Return"
+
+[node name="ConfirmButton" type="Button" parent="UI/Panel/VBox/ActionRow"]
 custom_minimum_size = Vector2(220, 44)
 layout_mode = 2
-size_flags_horizontal = 4
 text = "Confirm & Enter Village"

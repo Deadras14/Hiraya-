@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3]
+[gd_scene load_steps=11 format=3]
 
 [ext_resource type="PackedScene" path="res://scenes/environment/bridges/BridgeStoneStreet2.tscn" id="1"]
 [ext_resource type="PackedScene" path="res://scenes/environment/paths/PathStoneStraight.tscn" id="2"]
@@ -9,6 +9,8 @@
 [ext_resource type="PackedScene" path="res://scenes/environment/props/RockFormation.tscn" id="7"]
 [ext_resource type="PackedScene" path="res://scenes/environment/props/VillageBench.tscn" id="8"]
 [ext_resource type="PackedScene" path="res://scenes/environment/props/StreetLamp.tscn" id="9"]
+[ext_resource type="PackedScene" path="res://assets/environment/japanese_village_nature/GLB/SM_Wafu_Sakura_Bloom_01.glb" id="10"]
+[ext_resource type="PackedScene" path="res://assets/environment/japanese_village_nature/GLB/SM_Wafu_MossRock_M_01.glb" id="11"]
 
 [node name="NatureDistrict" type="Node3D"]
 
@@ -80,3 +82,15 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.0, 0, -18.0)
 
 [node name="Flower5" parent="." instance=ExtResource("6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 44.0, 0, 18.0)
+
+[node name="SakuraBloom1" parent="." instance=ExtResource("10")]
+transform = Transform3D(1.1, 0, 0, 0, 1.1, 0, 0, 0, 1.1, 33.5, 0, 12.5)
+
+[node name="SakuraBloom2" parent="." instance=ExtResource("10")]
+transform = Transform3D(0.95, 0, 0, 0, 0.95, 0, 0, 0, 0.95, 42.5, 0, -10.5)
+
+[node name="MossRock1" parent="." instance=ExtResource("11")]
+transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 31.8, 0, 7.2)
+
+[node name="MossRock2" parent="." instance=ExtResource("11")]
+transform = Transform3D(1.0, 0, 0, 0, 1.0, 0, 0, 0, 1.0, 39.5, 0, 4.5)

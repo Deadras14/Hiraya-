@@ -16,6 +16,7 @@ extends CharacterBody3D
 @onready var camera_rig: PlayerCamera = $CameraRig
 @onready var interaction: PlayerInteraction = $InteractionSensor
 @onready var customizer: CharacterCustomizer = $CharacterCustomizer
+@onready var anim_controller: PlayerAnimationController = get_node_or_null("AnimationController") as PlayerAnimationController
 
 var mobile_move_vector: Vector2 = Vector2.ZERO
 var mobile_sprint: bool = false
@@ -51,11 +52,16 @@ func set_character_model(char_id: String) -> void:
 		if customizer != null:
 			customizer._cache_meshes()
 			customizer.apply_appearance(customizer.appearance)
+		if anim_controller != null:
+			anim_controller.rebuild_for_current_model()
 
 
 func _unhandled_input(event: InputEvent) -> void:
-	if event.is_action_pressed("interact") and interaction != null:
-		interaction.try_interact()
+	if event.is_action_pressed("interact"):
+		if anim_controller != null:
+			anim_controller.trigger_interact()
+		if interaction != null:
+			interaction.try_interact()
 
 
 func _physics_process(delta: float) -> void:

@@ -1,10 +1,11 @@
-[gd_scene load_steps=8 format=3]
+[gd_scene load_steps=9 format=3]
 
 [ext_resource type="Script" path="res://scripts/characters/player/player_controller.gd" id="1"]
 [ext_resource type="PackedScene" path="res://assets/characters/player/male/anime-man-character_rigged.glb" id="2"]
 [ext_resource type="Script" path="res://scripts/characters/player/player_camera.gd" id="3"]
 [ext_resource type="Script" path="res://scripts/characters/player/player_interaction.gd" id="4"]
 [ext_resource type="Script" path="res://scripts/characters/character_customizer.gd" id="5"]
+[ext_resource type="Script" path="res://scripts/characters/player/player_animation_controller.gd" id="6"]
 
 [sub_resource type="CapsuleShape3D" id="1"]
 radius = 0.35
@@ -27,6 +28,9 @@ shape = SubResource("1")
 [node name="CharacterCustomizer" type="Node" parent="." node_paths=PackedStringArray("visual_root")]
 script = ExtResource("5")
 visual_root = NodePath("../VisualRoot")
+
+[node name="AnimationController" type="Node" parent="."]
+script = ExtResource("6")
 
 [node name="CameraRig" type="Node3D" parent="."]
 script = ExtResource("3")
